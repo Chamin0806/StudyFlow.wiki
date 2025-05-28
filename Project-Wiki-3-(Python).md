@@ -34,4 +34,4 @@
 
   * 실행 포트: 3500  
 
-[⬅ 이전 페이지](page2.md) | [➡ 다음 페이지](page4.md)
+[⬅ 이전 페이지](https://github.com/Chamin0806/StudyFlow/wiki/Project-Wiki-2-(Java)) | [➡ 다음 페이지](https://github.com/Chamin0806/StudyFlow/wiki/Project-Wiki-4-(OverallFlow))
