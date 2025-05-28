@@ -34,7 +34,8 @@
 
 ---
 
- <a href="page2.html">➡ 다음 페이지: Wiki 2 (Java 서버)</a>
+ <a href="page2.html" target="_self">➡ 다음 페이지</a>
+
 
 
 
