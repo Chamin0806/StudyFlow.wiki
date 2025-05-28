@@ -24,4 +24,4 @@
 | CORS 오류 |	 FastAPI 서버에 CORS 허용 설정 추가 필요 |
 | 파일 업로드 실패 |	 파일 용량, 확장자(PDF만) 확인 |   
 
-[⬅ 이전 페이지](page3.md) 
+[⬅ 이전 페이지](https://github.com/Chamin0806/StudyFlow/wiki/Project-Wiki-3-(Python)) 
