@@ -24,4 +24,4 @@
 
 * 실행되면 index.html이 렌더링됨 
 
-[⬅ 이전 페이지](https://github.com/Chamin0806/StudyFlow/wiki/Project-Wiki-1-(Introduce) | [➡ 다음 페이지](https://github.com/Chamin0806/StudyFlow/wiki/Project-Wiki-3-(Python))
+[⬅ 이전 페이지](https://github.com/Chamin0806/StudyFlow/wiki/Project-Wiki-1-(Introduce)) | [➡ 다음 페이지](https://github.com/Chamin0806/StudyFlow/wiki/Project-Wiki-3-(Python))
