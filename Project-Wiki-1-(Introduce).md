@@ -34,7 +34,8 @@
 
 ---
 
- <a href="page2.html" target="_self">➡ 다음 페이지</a>
+[➡ 다음 페이지](https://github.com/Chamin0806/StudyFlow/wiki/Project-Wiki-2-(Java))
+
 
 
 
