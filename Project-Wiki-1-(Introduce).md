@@ -34,7 +34,8 @@
 
 ---
 
- [➡ 다음 페이지](./page2.md)
+ <a href="page2.html">➡ 다음 페이지: Wiki 2 (Java 서버)</a>
+
 
 
 
