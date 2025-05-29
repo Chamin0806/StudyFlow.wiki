@@ -1,1 +1,1 @@
-Welcome to the StudyFlow wiki!
+StudyFlow Wiki입니다.
